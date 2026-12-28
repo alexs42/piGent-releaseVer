@@ -1,0 +1,13 @@
+{
+  "protected_files": [
+    "notes_*.md",
+    "DASHBOARD.md"
+  ],
+  "protected_dirs": [
+    "archive",
+    ".agent-memory"
+  ],
+  "unreadable_files": [
+    "confidential.md"
+  ]
+}
